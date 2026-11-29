@@ -1,11 +1,11 @@
 ﻿#EXTM3U
 #EXTINF:-1  group-title="Основные",Первый канал
-#EXTVLCOPT:http-user-agent 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=q6EZwvhD0P-yRlWTIkZcMg&e=2095118005&scheme=https
 #EXTINF:-1  group-title="Основные",РТР Планета
 https://stream.smotrim.ru/hls/planeta_rtr_euro/playlist.m3u8?entity=channel&id=510&sign=5c0ac65d75140fac2fd938d77c92138d
 #EXTINF:-1  group-title="Основные",НТВ
-http://cdn.ntv.ru/ntv0/tracks-v3a1/mono.m3u8
+http://85.117.61.97:8000/play/a01u/index.m3u8
 #EXTINF:-1  group-title="Основные",Россия 24
 https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
 #EXTINF:-1  group-title="Основные",РБК
@@ -13,7 +13,7 @@ http://online.video.rbc.ru/online2/rbctv_1080p/index.m3u8
 #EXTINF:-1  group-title="Основные",Известия
 http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
 #EXTINF:-1  group-title="Основные",ТНТ
-#EXTVLCOPT:http-user-agent 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=9imteAyeXo8rxSSgVL-bHw&e=2095118006&scheme=https
 #EXTINF:-1  group-title="Основные",Рен ТВ
 http://185.46.16.239:8000/REN_TV
@@ -22,24 +22,24 @@ https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv
 #EXTINF:-1  group-title="Основные",СТС
 http://185.76.10.53:8080/srv5/sts_hd/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1  group-title="Основные",ОТР
-#EXTVLCOPT:http-user-agent 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/faa934385b83f9e8a92f5484defae5fa/index.m3u8?s=Keq5SbGCEPv6l2esemDKhw&e=2095118041&scheme=https
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/osem70/TV-playlist/refs/heads/main/OCH.png" group-title="Основные",ОСН
 https://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
 #EXTINF:-1  group-title="Основные",ТВ3 HD
-#EXTVLCOPT:http-user-agent 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=t0kJjz1CW1natF7_HWs_VQ&e=2095118008&scheme=https
 #EXTINF:-1  group-title="Основные",ТНТ4
-#EXTVLCOPT:http-user-agent 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=18pmegPBp3CMraNqzcemEw&e=2095118006&scheme=https
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/osem70/TV-playlist/refs/heads/main/Rutube_TV.png" group-title="Основные",Rutube TV
-#EXTVLCOPT:http-user-agent 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=X_A7vGeoiOvquTUCd5DkwQ&e=2095118005&scheme=https
 #EXTINF:-1  group-title="Основные",Пятница HD
-#EXTVLCOPT:http-user-agent 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/9f87a9a0cecbe773be6fddcbd93585ac/index.m3u8?s=crZEbR2WAc6damcX_igJnA&e=2095118007&scheme=https
 #EXTINF:-1  group-title="Основные",СТС Love
-#EXTVLCOPT:http-user-agent 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/32dc45cf878497abe1c9695e228f039b/index.m3u8?s=-LJ1eUYBrxaVDoB_WlvRqw&e=2095118008&scheme=https
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/osem70/TV-playlist/refs/heads/main/Vesti_FM.png" group-title="Основные",Вести ФМ
 https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
@@ -58,27 +58,27 @@ https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/osem70/TV-playlist/refs/heads/main/360_RU.png" group-title="Основные",360°RU
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
 #EXTINF:-1  group-title="Основные",КРИК-ТВ
-#EXTVLCOPT:http-user-agent 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/f372aa2aff09518d050ecdf70956012c/index.m3u8?s=vzNEkg0nj6ylHeq7ATGWBQ&e=2095118034&scheme=https
 #EXTINF:-1  group-title="Основные",Суббота!
-#EXTVLCOPT:http-user-agent 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?s=E15107Fsr5k1cAQ0zzuzlQ&e=2095118010&scheme=https
 #EXTINF:-1  group-title="Основные",Ю
-#EXTVLCOPT:http-user-agent 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?s=KqRM15HUsNj_eog7H1lPcQ&e=2095118010&scheme=https
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/osem70/TV-playlist/refs/heads/main/tv_briks.png" group-title="Основные",BRICS
 https://rusbrics.mediacdn.ru/cdn/brics/russian/playlist.m3u8
 #EXTINF:-1  group-title="Основные",НТВ Хит
-#EXTVLCOPT:http-user-agent 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 OPR/115.0.0.0
+#EXTVLCOPT:http-user-agent10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 OPR/115.0.0.0
 https://cdn.ntv.ru/th_hit/tracks-v1a1/playlist.m3u8
 #EXTINF:-1  group-title="Основные",НТВ Сериал
-#EXTVLCOPT:http-user-agent 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 OPR/115.0.0.0
+#EXTVLCOPT:http-user-agent10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 OPR/115.0.0.0
 https://cdn.ntv.ru/th_serial/tracks-v1a1/playlist.m3u8
 #EXTINF:-1  group-title="Основные",Вместе-РФ
-#EXTVLCOPT:http-user-agent 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/f6a6d5c955180d0d0f80c66d0b6150d3/index.m3u8?s=PQMGFV00KNlWo6kyenlyzg&e=2095118035&scheme=https
 #EXTINF:-1  group-title="Основные",Ника ТВ
-#EXTVLCOPT:http-user-agent 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/37d722b7752cd193a3f94d71cc9d60f5/index.m3u8?s=e_muIa8uZ67wptYweMpK_Q&e=2095118027&scheme=https
 #EXTINF:-1  group-title="Основные",Еврокино
 http://176.118.197.101/Evrokino/index.m3u8
@@ -87,34 +87,34 @@ https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/osem70/TV-playlist/refs/heads/main/HIT_FM.png" group-title="Основные",Hit FM
 https://hitfm.nfthost.net/hls/hitfm/live_all/playlist.m3u8
 #EXTINF:-1  group-title="Основные",2x2
-#EXTVLCOPT:http-user-agent 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?s=yAsd8eQFTojeO-vOsCzAEw&e=2095118009&scheme=https
 #EXTINF:-1  group-title="Основные",Мы
-#EXTVLCOPT:http-user-agent 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/ee431650738a594119c3516ceda72775/index.m3u8?s=YjIyNrYSxEyunw2242F_wQ&e=2095118027&scheme=https
 #EXTINF:-1  tvg-logo="https://www.sputnikfm.ru/upload/iblock/6c9/6c90f76bb402d6a43e349e5f50c9f560.png" group-title="Основные",Радио Спутник ФМ
 https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
 #EXTINF:-1  group-title="Основные",Здоровое ТВ
 https://stream8.cinerama.uz/1428/tracks-v1a1/mono.m3u8
 #EXTINF:-1  group-title="Основные",НТВ Стиль
-#EXTVLCOPT:http-user-agent 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 OPR/115.0.0.0
+#EXTVLCOPT:http-user-agent10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 OPR/115.0.0.0
 https://cdn.ntv.ru/th_style/tracks-v1a1/playlist.m3u8
 #EXTINF:-1  group-title="Основные",НТВ-Право
-#EXTVLCOPT:http-user-agent 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 OPR/115.0.0.0
+#EXTVLCOPT:http-user-agent10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 OPR/115.0.0.0
 https://cdn.ntv.ru/th_pravo/tracks-v1a1/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/international/dw-int.png" group-title="Основные",DW Russian
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
 #EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/international/euro-news-int.png" group-title="Основные",Euronews Russian
 https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
 #EXTINF:-1  group-title="Основные",National Geographic
-#EXTVLCOPT:http-user-agent 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/2619fc295c16585ef018041d88f14db0/index.m3u8?s=MelBc0cW_qbBdMCOWxXOCA&e=2095118012&scheme=https
 #EXTINF:-1  group-title="Основные",Animal Planet
 https://stream8.cinerama.uz/1043/tracks-v1a1/mono.m3u8
 #EXTINF:-1  group-title="Основные",Da Vinci
 https://stream8.cinerama.uz/1231/index.m3u8
 #EXTINF:-1  group-title="Основные",Discovery Channel
-#EXTVLCOPT:http-user-agent 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/6422d62f7e1f87bc3aec45b462cd89ea/index.m3u8?s=78Kduu9_ns-hjQbvx5_Keg&e=2095118012&scheme=https
 #EXTINF:-1  group-title="Основные",Авто Плюс
 https://stream8.cinerama.uz/1036/index.m3u8
